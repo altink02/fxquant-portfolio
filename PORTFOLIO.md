@@ -6,7 +6,7 @@
 
 **[Explore the visual portfolio website — all 8 project showrooms](https://altink02.github.io/localcanvas-ai/portfolio/)**
 
-[Download CV](https://github.com/altink02/atlascall-portfolio/raw/refs/heads/main/cv/Altin-Kalludra-CV.pdf) · [GitHub](https://github.com/altink02) · [Review notes](REVIEW.md)
+[GitHub](https://github.com/altink02) · [Review notes](REVIEW.md)
 
 </div>
 
